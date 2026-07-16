@@ -1,2 +1,2 @@
 # repo-demo
-A Demo Repository for Git and Github
+A Demo Repository for Git and Github Class.
